@@ -20,7 +20,7 @@
   <img src="https://img.shields.io/badge/Email%20Me-0F172A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
  
-<a href="#"> <!-- Replace # with your LinkedIn URL -->
+<a href="https://www.linkedin.com/in/seidu-kamile/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 
@@ -33,20 +33,19 @@
 <div align="left">
 
 **Data Cleaning & BI**  
-[https://img.shields.io/badge/Microsoft%20Excel-0F172A?style=flat-square&logo=microsoftexcel&logoColor=21A366]
-[https://img.shields.io/badge/Power%20Query-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811]
-[https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square&logo=powerbi&logoColor=F2C811]
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-0F172A?style=flat-square)
+![Power Query](https://img.shields.io/badge/Power%20Query-0F172A?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-0F172A?style=flat-square)
 
 **Databases & SQL**  
-[https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1]
-[https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=60A5FA]
+![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=4479A1)
+![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=flat-square&logo=sqlite&logoColor=60A5FA)
 
 **Analysis & Programming**  
-[https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB]
-[https://img.shields.io/badge/pandas-0F172A?style=flat-square&logo=pandas&logoColor=60A5FA]
-[https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E]
-[https://img.shields.io/badge/Jupyter-0F172A?style=flat-square&logo=jupyter&logoColor=F37626]
-
+![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=3776AB)
+![pandas](https://img.shields.io/badge/pandas-0F172A?style=flat-square&logo=pandas&logoColor=60A5FA)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E)
+![Jupyter](https://img.shields.io/badge/Jupyter-0F172A?style=flat-square&logo=jupyter&logoColor=F37626)
 </div>
 
 <br />
